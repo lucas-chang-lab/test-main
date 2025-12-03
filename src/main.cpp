@@ -76,8 +76,8 @@ void autonomous() {
         default: break;
     }
     // Move to x: 20 and y: 15, and face heading 90. Timeout set to 4000 ms
-    chassis.moveToPose(24,24,90,5000);
-    chassis.moveToPose(0,0,0,5000);
+    // chassis.moveToPose(24,24,90,5000);
+    // chassis.moveToPose(0,0,0,5000);
 
 }
 
